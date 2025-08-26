@@ -1,0 +1,19 @@
+# Resoluções dos exercicíos propostos na lista 01
+
+# Exercício #1:
+# Declare uma variável com o texto "Programar em Python é muito bom",
+# E a imprima na tela o conteúdo da variável.
+
+texto = "Programar em Python é muito bom" 
+print(texto)
+
+# Exercício #2:
+# Faça um programa que leia 4 notas de um estudante
+# E imprima na tela a média das notas.
+# (Eu gosto desse então ele voltará em outras listas no futuro :p)
+
+nota01 = int(input("Digite a primeira nota: "))
+# Exercício #2:
+# Faça um programa que leia 4 notas de um estudante
+# E imprima na tela a média das notas.
+# (Eu gosto desse então ele voltará em outras listas no futuro :p)
